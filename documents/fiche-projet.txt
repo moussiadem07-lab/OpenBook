@@ -1,0 +1,14 @@
+OPENBOOK — Fiche de présentation
+Projet pédagogique : Bibliothèque en ligne & E-book
+ISET Béja — 2026/2027
+
+OpenBook est une maquette front-end responsive de bibliothèque numérique.
+Le catalogue contient douze mini-livres originaux rédigés pour cette démonstration.
+Fonctions : recherche, filtres, fiches détaillées, lecture intégrée, réservation, contact,
+inscription, connexion et tableau d'administration simulé.
+
+Technologies : HTML5, CSS3, Bootstrap 5, JavaScript ES6+, localStorage et sessionStorage.
+
+Important : l'authentification et l'administration sont des simulations côté navigateur.
+Ne pas utiliser de vrais mots de passe ou de données personnelles sensibles.
+Identifiants de démonstration admin : admin / admin123.
